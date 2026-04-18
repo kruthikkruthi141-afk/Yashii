@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Yashii ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      font-family: Arial;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      overflow: hidden;
+    }
+
+    h1 {
+      margin-top: 100px;
+      font-size: 30px;
+      color: white;
+    }
+
+    p {
+      color: white;
+      font-size: 18px;
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      margin: 15px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    #yesBtn {
+      background-color: #ff2e63;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Hey Yashii ❤️</h1>
+<p>I have something important to ask you...</p>
+<h1>Will you marry me? 💍</h1>
+
+<button id="yesBtn" onclick="yesClicked()">Yes 😍</button>
+<button id="noBtn" onclick="noClicked()">No 😜</button>
+
+<script>
+  let size = 18;
+
+  function yesClicked() {
+    document.body.innerHTML = `
+      <h1 style="color:white; margin-top:120px;">
+        Yashii ❤️ You made my day 😍💖
+      </h1>
+      <p style="color:white;">
+  Okay… now I’m officially lucky 😍” 😜❤️
+</p>
+        
+      
+    `;
+  }
+
+  function noClicked() {
+    size += 10;
+
+    let yesBtn = document.getElementById("yesBtn");
+    yesBtn.style.fontSize = size + "px";
+    yesBtn.style.padding = (size/2) + "px " + size + "px";
+
+    let x = Math.random() * (window.innerWidth - 100);
+    let y = Math.random() * (window.innerHeight - 50);
+
+    let noBtn = document.getElementById("noBtn");
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+  }
+</script>
+
+</body>
+</html>
